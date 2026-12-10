@@ -14,24 +14,79 @@
  ],
  "stale_capacity_rows": [
   {
+   "name": "Benjamin Farrugia",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Hamish Finlayson",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Jayde Pene",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Joyce Lai",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Kathryn Zammit",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Kirsty Lei",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Louise Roche",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Nicholas Youssef",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Qi'En Liang",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Samantha Kuipers",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
+   "name": "Samreena Zahoor",
+   "last_updated": "2026-12-07 5:00",
+   "hours_old": 75.9
+  },
+  {
    "name": "Shila Kerr",
    "last_updated": "2026-09-23 6:00",
-   "hours_old": 1846.9
+   "hours_old": 1874.9
   },
   {
    "name": "Trevor Li",
    "last_updated": "2026-08-28 9:38",
-   "hours_old": 2467.3
+   "hours_old": 2495.3
   },
   {
    "name": "Tomas Megalaa",
    "last_updated": "2026-08-13 6:00",
-   "hours_old": 2830.9
+   "hours_old": 2858.9
   },
   {
    "name": "Vincent Le",
    "last_updated": "2026-08-13 6:00",
-   "hours_old": 2830.9
+   "hours_old": 2858.9
   }
  ],
  "duplicate_capacity_rows": [
